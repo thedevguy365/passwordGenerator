@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="password.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="body">
+    <div class="modes">
+        <button class="darkMode"><i class='bx  bxs-moon'></i></button>
+        <button class="lightMode"><i class='bx  bxs-sun-dim'></i></button>
+    </div>
+    
+    <div class="generatorBox">
+        <h1 class="boxHeader">Random Password Generator</h1>
+        <div class="insideBox">
+            <input type="text" name="" id="" class="passwordOutput" placeholder="..." readonly>
+            <button class="copyButton"><i class='bx  bxs-copy'></i></button>
+        </div>
+        
+        <button class="generateButton">
+            Generate
+        </button>
+        <button class="resetButton">
+            Reset
+        </button>
+        <p class="characterLength"></p>
+    </div>
+
+    <script src="password.js"></script>
+</body>
+</html>
